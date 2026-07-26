@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "anons-web-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "web", "run", "dev", "--", "-p", "3200"],
+      "port": 3200
+    },
+    {
+      "name": "anons-web",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["--yes", "serve", "web/out", "-l", "3200"],
+      "port": 3200
+    },
+    {
+      "name": "anons-browser-ui",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["--yes", "serve", "browser/src/ui", "-l", "3300"],
+      "port": 3300
+    }
+  ]
+}

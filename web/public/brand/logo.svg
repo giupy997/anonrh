@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- anons — hooded figure mark. Solid lime hood, face left in shadow. -->
+  <defs>
+    <radialGradient id="haze" cx="50%" cy="46%" r="60%">
+      <stop offset="0%" stop-color="#caf804" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#caf804" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#caf804" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="#000000"/>
+  <rect width="512" height="512" rx="116" fill="url(#haze)"/>
+  <!-- glow echo of the silhouette -->
+  <path d="M92 432
+           C94 378 124 350 168 338
+           C150 240 184 146 256 138
+           C328 146 362 240 344 338
+           C388 350 418 378 420 432
+           Z"
+        fill="none" stroke="#caf804" stroke-width="30" stroke-linejoin="round" opacity="0.10"/>
+  <path d="M92 432
+           C94 378 124 350 168 338
+           C150 240 184 146 256 138
+           C328 146 362 240 344 338
+           C388 350 418 378 420 432
+           Z"
+        fill="none" stroke="#caf804" stroke-width="14" stroke-linejoin="round" opacity="0.22"/>
+  <!-- hooded bust, solid -->
+  <path d="M92 432
+           C94 378 124 350 168 338
+           C150 240 184 146 256 138
+           C328 146 362 240 344 338
+           C388 350 418 378 420 432
+           Z"
+        fill="#caf804"/>
+  <!-- face void -->
+  <ellipse cx="256" cy="262" rx="55" ry="70" fill="#000000"/>
+  <!-- neckline notch -->
+  <path d="M228 432 L256 372 L284 432 Z" fill="#000000"/>
+</svg>
