@@ -42,8 +42,12 @@ Rebrand `@unk0vpn` (or create the new handle) → update `TWITTER` in
 ## 5. Browser release
 - `browser/package.json` → bump to `0.2.0` (name/productName/appId already anons;
   the new hooded icon is already in `browser/build/icon.png`).
-- Build installers, publish a Release on `giupy997/anonrh`, then update the
-  `DOWNLOAD_*` URLs in the VPS `.env` + restart.
+- Re-enable CI first: the installer workflow lives at `infra/ci/build-browser.yml`
+  (parked there because the first push was made with a token missing the
+  `workflow` scope). Run `gh auth refresh -h github.com -s workflow`, then
+  `git mv infra/ci/build-browser.yml .github/workflows/` + push.
+- Build installers (CI on tag, or locally), publish a Release on
+  `giupy997/anonrh`, then update the `DOWNLOAD_*` URLs in the VPS `.env` + restart.
 
 ## 6. Domain (when bought)
 - Add the domain on Netlify (site + DNS).
