@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import BackgroundFX from '../components/BackgroundFX';
-import Globe from '../components/Globe';
 import AccessPanel from '../components/AccessPanel';
 import Socials from '../components/Socials';
 
@@ -139,8 +138,10 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="hero-globe">
-            <Globe />
+          <div className="hero-globe hero-keyhole" aria-hidden="true">
+            <div className="keyhole-img" />
+            <div className="keyhole-glow" />
+            <div className="keyhole-pulse" />
           </div>
         </section>
 
