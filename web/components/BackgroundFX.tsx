@@ -5,7 +5,9 @@ import { useEffect, useRef } from 'react';
 type Star = { x: number; y: number; r: number; a: number; tw: number; vx: number };
 type Glow = { x: number; y: number; r: number; vx: number; vy: number; c: string };
 
-export default function BackgroundFX() {
+export type BrandBg = 'bg1' | 'bg2' | 'bg3' | 'bg4' | 'bg5';
+
+export default function BackgroundFX({ bg = 'bg1' }: { bg?: BrandBg }) {
   const ref = useRef<HTMLCanvasElement>(null);
 
   useEffect(() => {
@@ -92,5 +94,10 @@ export default function BackgroundFX() {
     };
   }, []);
 
-  return <canvas ref={ref} className="bg-canvas" aria-hidden="true" />;
+  return (
+    <>
+      <div className={`site-bg site-bg--${bg}`} aria-hidden="true" />
+      <canvas ref={ref} className="bg-canvas" aria-hidden="true" />
+    </>
+  );
 }

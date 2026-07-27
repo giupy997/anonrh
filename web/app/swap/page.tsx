@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function SwapPage() {
   return (
     <>
-      <BackgroundFX />
+      <BackgroundFX bg="bg2" />
 
       <header className="nav">
         <Link className="brand" href="/">

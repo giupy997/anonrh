@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function SearchPage() {
   return (
     <>
-      <BackgroundFX />
+      <BackgroundFX bg="bg5" />
 
       <header className="nav">
         <Link className="brand" href="/">

@@ -59,7 +59,9 @@ a {
   pointer-events: none;
 }
 
-/* Full-page brand background (official pack) under the starfield. */
+/* Full-page brand background (official pack) under the starfield.
+   One background per page: home=bg1 (node mesh), swap=bg2 (rings),
+   download=bg3 (keyhole tunnel), search=bg5 (orbital scan). bg4 = spare. */
 .site-bg {
   position: fixed;
   inset: 0;
@@ -68,6 +70,10 @@ a {
   opacity: 0.5;
   pointer-events: none;
 }
+.site-bg--bg2 { background-image: url('/brand/bg/bg2.jpg'); }
+.site-bg--bg3 { background-image: url('/brand/bg/bg3.jpg'); }
+.site-bg--bg4 { background-image: url('/brand/bg/bg4.jpg'); }
+.site-bg--bg5 { background-image: url('/brand/bg/bg5.jpg'); }
 .site-bg::after {
   content: '';
   position: absolute;
